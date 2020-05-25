@@ -1,6 +1,6 @@
 # [[Home Base ADDVulcan]]
 
-* [[**Space Cadets**]]
+* [[Space Cadets]]
    * [[LT Commander Data]]
    * [[LT Starbuck]]
    * [[Capt Solo]]
