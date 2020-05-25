@@ -17,7 +17,7 @@
    * [[Magic Bus]]
    * [[Bytes Away!]]
    * [[Sun? On my Sat?]]
-   * [[Moneky in the Middle]]
+   * [[Monkey in the Middle]]
    * [[Sun? On my Sat? Again?]]
   
 * [[Ground Segment]]
