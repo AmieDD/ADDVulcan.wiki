@@ -31,7 +31,7 @@
    * [[Phasors to Stun]]
    * [[56K Flex Magic]]
    * [[Phasors to Kill]]
-   * [[Ground Control to Magic Tom]]
+   * [[Ground Control to Major Tom]]
    * [[Something's Out There]]
 
 * [[Payload Modules]]
