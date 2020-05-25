@@ -1,9 +1,9 @@
 # Home Base ADDVulcan
 
 * **Space Cadets**
-   * LT Commander Data
-   * LT Starbuck
-   * Capt Solo
+   * [[LT Commander Data]]
+   * [[LT Starbuck]]
+   * [[Capt Solo]]
 
 * **Astronomy, Astrophysics, Astrometry, Astrodynamics, AAAA**
    * I Like to Watch
