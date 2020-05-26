@@ -1,4 +1,4 @@
-#Digital Filters, Meh
+# Digital Filters, Meh
 
 Included is the simulation code for the attitude control loop for a satellite in orbit. A code reviewer said I made a pretty big mistake that could allow a star tracker to misbehave. Although my code is flawless, I put in some checks to make sure the star tracker can't misbehave anyways.
 
