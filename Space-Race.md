@@ -5,7 +5,7 @@ LaunchDotCom's Carnac 3.0 flight software is communicating over a TCP port but a
 
 Ticket
 Present this ticket when connecting to the challenge:
-ticket{papa56379juliet:GCv8Uy-1SxvOxb9VYiYBFPZgxzv1GbJeoHX-H7C_-SFkNX8pFIpIqjCPWbchPJZx-w}
+
 Don't share your ticket with other teams.
 
 Connecting
