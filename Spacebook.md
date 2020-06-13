@@ -8,7 +8,7 @@ Note: The catalog format is unit vector (X,Y,Z) in a celestial reference frame a
 
 Ticket
 Present this ticket when connecting to the challenge:
-ticket{lima7702echo:GOyjDIdBj0Usr3QfAviCm42aj3Gxn8y8nKcyi4ae31fPnxGHgEbFm6FrT2NpwvExDg}
+
 Don't share your ticket with other teams.
 
 Connecting
