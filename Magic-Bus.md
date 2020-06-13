@@ -4,7 +4,7 @@ There's a very busy bus we've tapped a port onto, surely there is some juicy inf
 
 #Ticket
 Present this ticket when connecting to the challenge:
-ticket{victor29485sierra:GNDXdsBtKlC7sQZW_EFaCGdgm41FycgQLdeP2W63P44eKIin0538ex3AtXvhP0Sp3w}
+
 Don't share your ticket with other teams.
 
 #Connecting
