@@ -4,7 +4,7 @@ Fire up your Google Earth Pro and brush up on your KML tutorials, we're going to
 
 Ticket
 Present this ticket when connecting to the challenge:
-ticket{whiskey61339xray:GDj2oodgEHG95KLVVJRhLBsv-eLQroIa95vthAasorOqN8FgUkoOQKWDrqQCaEH1Zw}
+
 Don't share your ticket with other teams.
 
 Connecting
