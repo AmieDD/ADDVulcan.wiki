@@ -3,7 +3,7 @@ Here is the output from a CCD Camera from a star tracker, identify as many stars
 
 ## Ticket
 Present this ticket when connecting to the challenge:
-ticket{victor624juliet:GLokOngLOluXVb4dQizz9cmvj8s-3UVmrjWWG0sb8v19OKnXs8ZCc4El6KqEDs8byQ}
+
 Don't share your ticket with other teams.
 
 ## Connecting
